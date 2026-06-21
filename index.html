@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rubin Varghese — AI Engineering Portfolio</title>
+<meta name="description" content="Production AI engineering portfolio: LLM fine-tuning, document AI / OCR, compliance automation, and analytics dashboards.">
+<style>
+  :root{
+    --bg:#0b0e14; --panel:#141926; --panel-2:#1b2230; --line:#232c3d;
+    --text:#e6edf3; --muted:#8b97a8; --accent:#5eead4; --accent-2:#7c9cff;
+    --chip:#1f2937; --good:#34d399; --lock:#f0a35e;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;
+    background:radial-gradient(1200px 600px at 80% -10%,#16203a 0%,transparent 60%),var(--bg);
+    color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+
+  /* Hero */
+  header{padding:84px 0 40px}
+  .eyebrow{color:var(--accent);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;margin-bottom:14px}
+  h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.08;font-weight:800;letter-spacing:-.02em}
+  h1 .grad{background:linear-gradient(100deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lede{color:var(--muted);font-size:clamp(1.02rem,2.2vw,1.22rem);max-width:680px;margin-top:18px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:600;font-size:.92rem;text-decoration:none;border:1px solid var(--line);transition:.18s}
+  .btn.primary{background:linear-gradient(100deg,var(--accent),var(--accent-2));color:#06121a;border:none}
+  .btn.ghost{background:var(--panel);color:var(--text)}
+  .btn:hover{transform:translateY(-2px)}
+  .stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+  .stack span{font-size:.78rem;color:var(--muted);background:var(--panel);border:1px solid var(--line);padding:5px 11px;border-radius:999px}
+
+  /* Sections */
+  section{padding:34px 0}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin:8px 0 22px}
+  .sec-head h2{font-size:1.35rem;font-weight:700;letter-spacing:-.01em}
+  .sec-head .rule{flex:1;height:1px;background:var(--line)}
+  .sec-head .count{color:var(--muted);font-size:.85rem}
+
+  /* Cards */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+  .card{background:linear-gradient(180deg,var(--panel),var(--panel-2));border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;transition:.2s;position:relative;overflow:hidden}
+  .card:hover{border-color:#33415c;transform:translateY(-3px);box-shadow:0 14px 40px -22px #000}
+  .card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:8px}
+  .card h3{font-size:1.08rem;font-weight:700;letter-spacing:-.01em}
+  .badge{font-size:.66rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px;white-space:nowrap}
+  .badge.live{color:var(--good);background:rgba(52,211,153,.12);border:1px solid rgba(52,211,153,.3)}
+  .badge.priv{color:var(--lock);background:rgba(240,163,94,.1);border:1px solid rgba(240,163,94,.28)}
+  .card p{color:var(--muted);font-size:.92rem;flex:1}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 16px}
+  .tags span{font-size:.7rem;color:var(--accent);background:var(--chip);padding:3px 9px;border-radius:6px}
+  .links{display:flex;gap:10px;flex-wrap:wrap}
+  .links a{font-size:.83rem;font-weight:600;text-decoration:none;color:var(--text);border:1px solid var(--line);padding:7px 13px;border-radius:8px;background:#0f1420;transition:.15s;display:inline-flex;align-items:center;gap:6px}
+  .links a:hover{border-color:var(--accent);color:var(--accent)}
+  .links a.demo{border-color:rgba(94,234,212,.35)}
+  .nolink{font-size:.78rem;color:var(--muted);font-style:italic;padding-top:6px}
+
+  footer{padding:50px 0 70px;border-top:1px solid var(--line);margin-top:30px;color:var(--muted);font-size:.86rem;text-align:center}
+  footer a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">AI Engineering Portfolio</div>
+    <h1>Rubin Varghese<br><span class="grad">production AI, shipped.</span></h1>
+    <p class="lede">I build practical AI systems end-to-end — LLM fine-tuning, document understanding &amp; OCR, regulatory-compliance automation, and analytics dashboards. Below is a living index of projects, with live demos where available.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/rubinagentagi-tech" target="_blank" rel="noopener">GitHub →</a>
+      <a class="btn ghost" href="mailto:rubinagentagi@gmail.com">Email me</a>
+    </div>
+    <div class="stack">
+      <span>LLM fine-tuning</span><span>RAG</span><span>Vision / OCR</span><span>FastAPI</span>
+      <span>WebSockets</span><span>Python</span><span>Serverless</span><span>Ollama (local LLMs)</span><span>here.now</span>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer>
+    Built &amp; maintained by Rubin Varghese · <a href="https://github.com/rubinagentagi-tech">github.com/rubinagentagi-tech</a> · <a href="mailto:rubinagentagi@gmail.com">rubinagentagi@gmail.com</a><br>
+    <span style="opacity:.6">Updated June 2026 · Hosted on here.now</span>
+  </footer>
+</div>
+
+<script>
+/* ---- Living project index. Add new projects here. ----
+   repoUrl  : public GitHub link (omit for private repos)
+   demoUrl  : live here.now / web demo (omit if none)
+   status   : 'live' | 'private'
+*/
+const SECTIONS = [
+  {
+    name: "LLM & Fine-Tuning",
+    projects: [
+      {
+        title: "Lease-vs-Buy Decision Model (fine-tuned LLM)",
+        blurb: "Fine-tuned a language model to recommend equipment lease-vs-buy decisions under Ontario tax & accounting rules. Covers dataset curation, a training notebook, and evaluation against held-out scenarios.",
+        tags: ["Fine-tuning","LLM","Dataset curation","Python"],
+        status: "private"
+      },
+      {
+        title: "AI Customs HS-Code Classifier",
+        blurb: "AI-assisted tariff classification across 2,949 customs HS-code entries, using LLM reasoning to map free-text goods descriptions to the correct code with justification.",
+        tags: ["LLM","Classification","Reasoning","Domain data"],
+        status: "private"
+      }
+    ]
+  },
+  {
+    name: "Document AI / OCR",
+    projects: [
+      {
+        title: "Offline Handwriting & Document OCR Service",
+        blurb: "An OCR microservice backed by a local Ollama vision model (granite3.2-vision). Extracts text from handwriting, receipts, and scanned forms — fully offline, privacy-first, no data leaves the machine.",
+        tags: ["Vision","OCR","Ollama","FastAPI"],
+        status: "private"
+      },
+      {
+        title: "Local-First Document Scanner",
+        blurb: "Upload images or PDFs and extract structured text via a vision model, with a clean web UI. Designed for sensitive documents that can't go to the cloud.",
+        tags: ["OCR","Vision","Python","Web UI"],
+        status: "private"
+      }
+    ]
+  },
+  {
+    name: "Compliance & Workflow Automation",
+    projects: [
+      {
+        title: "Crew Certification & Compliance Engine",
+        blurb: "A rules engine for workforce certification compliance (STCW / Transport Canada). Tracks expiries, runs a 'regulation watch', and offers self-service — all in a single-file, zero-dependency web app.",
+        tags: ["Rules engine","Compliance","Single-file app"],
+        repoUrl: "https://github.com/rubinagentagi-tech/crew-cert-tracker",
+        demoUrl: "https://minty-jasper-cr6z.here.now/",
+        status: "live"
+      },
+      {
+        title: "Medical Chest & IMO Equipment Tracker",
+        blurb: "Tracks medical inventory and IMO-mandated equipment against the WHO IMGS (3rd Ed.), with expiry alerts and mandated-equipment checks for ocean-going operations.",
+        tags: ["Compliance","Inventory","Standards-driven"],
+        repoUrl: "https://github.com/rubinagentagi-tech/solas-medical-chest-tracker",
+        demoUrl: "https://gilded-globe-qkp7.here.now/",
+        status: "live"
+      },
+      {
+        title: "Environmental-Compliance e-Log + Procurement Chain-of-Custody",
+        blurb: "A MARPOL-style environmental compliance e-log paired with a purchasing chain-of-custody, capturing an auditable record across a multi-asset operation.",
+        tags: ["MARPOL","Audit trail","Procurement"],
+        status: "private"
+      },
+      {
+        title: "Maritime Freight & Logistics Estimator",
+        blurb: "A single-file web tool that estimates freight rates and logistics costs for maritime shipments from configurable inputs.",
+        tags: ["Estimator","Logistics","Web tool"],
+        demoUrl: "https://indigo-pellet-ham4.here.now/",
+        status: "private"
+      },
+      {
+        title: "Customs HS-Code Finder (Serverless)",
+        blurb: "A static front-end paired with a serverless LLM proxy (Vercel) so an API key never ships to the browser — a clean pattern for client-side AI tools.",
+        tags: ["Serverless","LLM proxy","Vercel"],
+        status: "private"
+      }
+    ]
+  },
+  {
+    name: "Dashboards & Analytics",
+    projects: [
+      {
+        title: "LLM Agent Usage & Cost Analytics",
+        blurb: "Parses agent session logs into an interactive dashboard — token burn, cost by model and project, daily trends, and an hour-of-week activity heatmap.",
+        tags: ["Analytics","Data viz","Cost modeling"],
+        status: "private"
+      },
+      {
+        title: "Real-Time Kanban Board",
+        blurb: "A collaborative Kanban board with live multi-client sync — FastAPI + WebSockets + SQLite.",
+        tags: ["FastAPI","WebSockets","Realtime","SQLite"],
+        status: "private"
+      },
+      {
+        title: "Live System / Ops Dashboard",
+        blurb: "A real-time system monitor streaming CPU, memory, and process metrics over WebSockets — FastAPI + psutil.",
+        tags: ["FastAPI","WebSockets","Monitoring","psutil"],
+        status: "private"
+      }
+    ]
+  }
+];
+
+function card(p){
+  const badge = p.status === 'live'
+    ? '<span class="badge live">● Live demo</span>'
+    : '<span class="badge priv">🔒 Private</span>';
+  const tags = p.tags.map(t=>`<span>${t}</span>`).join('');
+  let links = '';
+  if (p.demoUrl) links += `<a class="demo" href="${p.demoUrl}" target="_blank" rel="noopener">Live demo ↗</a>`;
+  if (p.repoUrl) links += `<a href="${p.repoUrl}" target="_blank" rel="noopener">Source ↗</a>`;
+  if (!links) links = `<span class="nolink">Source private — available on request</span>`;
+  return `<article class="card">
+    <div class="top"><h3>${p.title}</h3>${badge}</div>
+    <p>${p.blurb}</p>
+    <div class="tags">${tags}</div>
+    <div class="links">${links}</div>
+  </article>`;
+}
+
+document.getElementById('app').innerHTML = SECTIONS.map(s=>`
+  <section>
+    <div class="sec-head"><h2>${s.name}</h2><span class="rule"></span><span class="count">${s.projects.length} project${s.projects.length>1?'s':''}</span></div>
+    <div class="grid">${s.projects.map(card).join('')}</div>
+  </section>
+`).join('');
+</script>
+</body>
+</html>
